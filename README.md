@@ -1,13 +1,13 @@
-# Yang Dabin Portfolio v9
+# Yang Dabin Portfolio v21
 
 ## 실행
 VS Code에서 이 폴더를 열고 `index.html`을 선택한 뒤 **Go Live**를 누릅니다.
 
 ## 문서/이미지 경로
 - `assets/docs/T10_Unity_Android_paper.pdf`
-- `assets/docs/YangDabin_Resume.docx`
-- `assets/docs/YangDabin_Self_Introduction.docx`
-- `assets/docs/YangDabin_Career_Project_Description.docx`
+- `assets/docs/YangDabin_Resume.pdf`
+- `assets/docs/YangDabin_Self_Introduction.pdf`
+- `assets/docs/YangDabin_Career_Project_Description.pdf`
 - `assets/img/t10_entropy.png`
 
 위 파일들은 `index.html`의 상대경로와 동일하게 포함되어 있습니다.
@@ -51,3 +51,11 @@ VS Code에서 이 폴더를 열고 `index.html`을 선택한 뒤 **Go Live**를 
 - Attendance count updated to 37 days / 40 training days.
 - Attendance source date: 2026-10-12, before today's check-in was confirmed.
 - Ritual and assignment-submission metrics remain based on 2026-10-08 until their latest records are provided.
+
+
+## v21 Notion portfolio refresh
+- Portfolio content aligned with the Notion page "Portfolio - Yang Dabin" and its project database (retrieved 2026-12-17).
+- Updated the introduction, education/activity summary, proof metrics, featured work, project cards, skills, documents copy, and contact links.
+- Corrected project links to the current repositories, including SKT-ALEPH-Defense, KeyGuard-XDR, and VulnLab-Hardened.
+- KeyGuard XDR is presented as a separate local educational SOC UI; SKT ALEPH Defense is described as a local demo, not a production-connected security platform.
+- Kept the existing styles.css and script.js unchanged. Layout, colors, typography, cards, navigation, animations, filters, and responsive behavior remain as before.
