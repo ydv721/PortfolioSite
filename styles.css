@@ -548,3 +548,9 @@ body{background:var(--blue-50);color:var(--text)}
   mask-image:none;
 }
 .feature-primary .feature-image::after{display:none}
+
+/* Keep the ABOUT heading on one line across screen sizes. */
+.section-heading #about-title {
+  font-size: clamp(1rem, 3.2vw, 2.8rem);
+  white-space: nowrap;
+}
