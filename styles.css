@@ -89,31 +89,7 @@ img{display:block;max-width:100%}
 .quick-nav{display:flex;gap:10px;align-items:center;padding:16px 0;overflow:auto;scrollbar-width:none}.quick-nav::-webkit-scrollbar{display:none}.quick-nav a{white-space:nowrap;padding:8px 13px;background:#f1f5f8;border-radius:999px;color:#405165;font-weight:700;font-size:.82rem}.quick-nav a:hover{background:var(--navy);color:#fff}
 
 .story-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-xl);padding:clamp(28px,5vw,58px);box-shadow:var(--shadow)}
-.story-card blockquote{
-  position:relative;
-  margin:0 0 38px;
-  padding:clamp(26px,3.6vw,38px) clamp(24px,4vw,42px);
-  border:1px solid #d9e7f1;
-  border-left:4px solid var(--blue);
-  border-radius:20px;
-  background:linear-gradient(118deg,#f4f9fd 0%,#edf5fb 58%,#f8fbfd 100%);
-  box-shadow:0 12px 28px rgba(31,78,111,.07),inset 0 1px 0 rgba(255,255,255,.9);
-  font-size:clamp(1.3rem,2.5vw,2.2rem);
-  line-height:1.42;
-  letter-spacing:-.04em;
-  font-weight:800;
-  color:var(--navy);
-}
-.story-card blockquote::before{
-  content:"MY APPROACH";
-  display:block;
-  margin-bottom:14px;
-  color:var(--blue);
-  font-size:.68rem;
-  line-height:1;
-  font-weight:800;
-  letter-spacing:.18em;
-}
+.story-card blockquote{font-size:clamp(1.45rem,3vw,2.55rem);line-height:1.38;letter-spacing:-.035em;font-weight:800;color:var(--navy);margin:0 0 38px;padding-left:22px;border-left:5px solid var(--yellow)}
 .story-columns{display:grid;grid-template-columns:1fr 1fr;gap:42px}.story-columns p{margin:0 0 18px;color:#334255;font-size:.96rem}.story-ending{margin:28px 0 0;padding:23px 24px;background:linear-gradient(90deg,#edf5fb,#eef9f8);border-radius:18px;font-weight:800;color:var(--navy);font-size:1.06rem}
 
 .proof-section{background:#dfeef7;border-block:1px solid #d0e1ec}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.metric-card{background:#fff;border:1px solid rgba(211,224,235,.95);border-radius:24px;padding:32px;min-height:235px;box-shadow:0 12px 32px rgba(25,63,91,.07);display:flex;flex-direction:column}.metric-card:nth-child(2){transform:translateY(-10px)}.metric-number{font-size:clamp(3.1rem,7vw,5.7rem);font-weight:800;letter-spacing:-.07em;color:var(--navy);line-height:1}.metric-number span{font-size:.34em;color:var(--blue);margin-left:3px}.metric-card h3{font-size:1.1rem;margin:20px 0 4px;color:var(--navy)}.metric-card p{margin:0;color:var(--muted);font-size:.88rem}.source{margin-top:auto;padding-top:18px;color:#7890a4;font-size:.72rem}.data-note{text-align:right;color:#718096;font-size:.73rem;margin:14px 4px 0}
@@ -580,15 +556,3 @@ body{background:var(--blue-50);color:var(--text)}
 }
 
 
-@media(max-width:760px){
-  .story-card blockquote{
-    margin-bottom:28px;
-    padding:23px 21px;
-    border-radius:16px;
-    font-size:clamp(1.18rem,5vw,1.55rem);
-  }
-  .story-card blockquote::before{
-    margin-bottom:11px;
-    font-size:.62rem;
-  }
-}
